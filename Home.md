@@ -19,6 +19,7 @@ All guides are organized in sections and by proficiency levels within each secti
 - [Test Chain Guide](https://github.com/makerdao/developerguides/tree/master/devtools/test-chain-guide/test-chain-guide.md)
 - [Introduction to Seth](https://github.com/makerdao/developerguides/tree/master/devtools/seth/seth-guide-01/seth-guide-01.md)
 - [Working with DSProxy](https://github.com/makerdao/developerguides/tree/master/devtools/working-with-dsproxy/working-with-dsproxy.md)
+- [How to build a Dai.js wallet plugin](https://github.com/makerdao/developerguides/blob/master/devtools/Dai.js/How-to-build-dai-js-wallet-plugin.md)
 
 ## Oasis Exchange
 
