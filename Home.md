@@ -26,6 +26,11 @@ All guides are organized in sections and by proficiency levels within each secti
 - [Intro to OasisDEX Protocol](https://github.com/makerdao/developerguides/tree/master/Oasis/intro-to-oasis/intro-to-oasis-maker-otc.md)
 - [How to use Oasis Direct Proxy on OasisDEX Protocol](https://github.com/makerdao/developerguides/tree/master/Oasis/oasis-direct-proxy.md)
 
+## Gnosis Multisig Wallet
+
+- [Migrating Sai to Dai using Gnosis Multisig Wallet UI](https://github.com/makerdao/developerguides/tree/master/gnosis-multisig/migrating-gnosis-multisig-guide/migrating-gnosis-multisig-guide-01.md)
+- [Activating Dai Savings Rate on Dai in Gnosis Multisig Wallet](https://github.com/makerdao/developerguides/tree/master/gnosis-multisig/dsr-gnosis-multisig-guide/dsr-gnosis-multisig-guide-01.md)
+
 ## Governance
 
 - [Vote Proxy Setup: Air-gapped Machine](https://github.com/makerdao/developerguides/tree/master/governance/vote-proxy-setup-airgapped-machine/vote-proxy-setup-airgapped-machine.md)
@@ -35,7 +40,7 @@ All guides are organized in sections and by proficiency levels within each secti
 - [Auctions 101](https://github.com/makerdao/developerguides/tree/master/keepers/auctions/auctions-101.md)
 - [Simple Arbitrage Keeper](https://github.com/makerdao/developerguides/tree/master/keepers/simple-arbitrage-keeper/simple-arbitrage-keeper.md)
 
-## MCD
+## Multi-Collateral Dai
 
 - [Introduction and Overview of Multi-Collateral Dai: MCD101](https://github.com/makerdao/developerguides/tree/master/mcd/mcd-101/mcd-101.md)
 - [Using MCD-CLI to create and close a Vault on Kovan](https://github.com/makerdao/developerguides/tree/master/mcd/mcd-cli/mcd-cli-guide-01/mcd-cli-guide-01.md)
